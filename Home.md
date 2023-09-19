@@ -1,27 +1,21 @@
 ![logo](https://raw.githubusercontent.com/AshiVered/SkyOS/main/res/logo.png)
 
 # What is SkyOS?
-SkyOS is custom ROM for KaiOS powered phones.
+SkyOS is a custom ROM for KaiOS-powered phones.
 
-Originally, the ROM was developed for the Nokia 800 tough, but there is now support for other devices as well.
+Originally, the ROM was developed for the Nokia 800 Tough, but now it also supports other devices.
 
 # Why SkyOS? What are the differences between SkyOS and stock KaiOS?
-KaiOS has tremendous potential: a browser-based system - so it's easy to develop apps for it. It's also the smart (or feature-rich, whichever you prefer) system that originally developed for classic phones (with a physical keyboard), therefore supports them well.
+KaiOS has tremendous potential—it's a browser-based system, making it easy to develop apps for. It's also a smart, feature-rich system originally designed for classic phones with physical keyboards, making it well-suited for such devices.
 
-With the support of big companies in the field of classic phones, like Nokia, it's generally good.
-It seemed that finally, Nokia would be back to the game.
+With the support of major companies in the classic phone industry, like Nokia, it initially seemed that Nokia was poised for a comeback.
 
-But..
+However, some mistakes were made:
+- The system is quite slow.
+- The system has limitations, such as difficulties in sideloading applications.
+- The system is burdened with bloatware and advertisements.
+- It appears that Nokia and KaiOS are often at odds with the community, rather than supporting it. While blocking security loopholes is necessary, attempting to restrict the device excessively raises concerns.
 
-some mistakes were made:
-- The system is very slow.
-- The system is very limited (it is difficult to sideload applications, for example)
-- The system is full of bloatware and advertisements.
-- It seems that Nokia&KaiOS are fighting the community, instead of supporting it (Blocking security loopholes is good. But trying to lock the device for any change... it's excessive).
-and more...
+Because of these issues, our goal is to revitalize Nokia and develop a more user-friendly ROM. We are working to enhance device speed by replacing stock apps with faster alternatives, thoroughly cleaning up the system, removing bloatware, and implementing various speed optimizations.
 
-
-Because of this, we want to make Nokia great again, and develop a more user-friendly ROM.
-We are trying to make the device faster, also by replacing stock apps with faster apps, also by thoroughly cleaup the system and removing bloatware, and various other speed fixes.
-
-As for the "locking" of the system... it's complicated. We provide a rooted boot.img, and a hacked recovery.img, but we want to achieve full opening - sideload of apps directly from the file explorer on the device and the like. We also use AdAway hosts to block ads.
+Regarding the "locking" of the system, it's a complex matter. We provide a rooted boot.img and a modified recovery.img, but our ultimate aim is full accessibility—enabling users to sideload apps directly from the device's file explorer, among other features. We also utilize AdAway hosts to block ads.
